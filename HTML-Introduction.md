@@ -21,7 +21,7 @@ The HTML element is everything from the start tag to the end tag:
 ## HTML Page Structure
 Below is a visualization of an HTML page structure:
 
-![HTML Page Structure](https://raw.githubusercontent.com/hridaya423/Images-for-external-sources/main/Page%20Structure.JPG?token=AP5MRJP2G7PUMDBK5OGLC7LADOCR4)
+![HTML Page Structure](https://raw.githubusercontent.com/hridaya423/Images-for-External-Sources1/main/Page%20Structure.png)
 
 > **_NOTE:_**  The content inside the <body> section (the white area above) will be displayed in a browser. The content inside the <title> element will be shown in the browser's title bar or the page's tab.
 
