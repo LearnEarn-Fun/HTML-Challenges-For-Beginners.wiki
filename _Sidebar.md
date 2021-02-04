@@ -8,5 +8,5 @@
       * [HTML Basic Attributes](https://github.com/LearnEarn-Fun/HTML-Challenges-For-Beginners/wiki/HTML-Basic-Attributes)
   * [HTML Headings](https://github.com/LearnEarn-Fun/HTML-Challenges-For-Beginners/wiki/HTML-Headings)
   * [HTML Paragraphs](https://github.com/LearnEarn-Fun/HTML-Challenges-For-Beginners/wiki/HTML-Paragraphs)
-  * [HTML Links](https://github.com/LearnEarn-Fun/HTML-Challenges-For-Beginners/wiki/HTML-Links)
   * [HTML Lists](https://github.com/LearnEarn-Fun/HTML-Challenges-For-Beginners/wiki/HTML-Lists)
+  * [HTML Links](https://github.com/LearnEarn-Fun/HTML-Challenges-For-Beginners/wiki/HTML-Links)
