@@ -33,3 +33,4 @@ This paragraph contains a lot of lines in the source code, but the browser ignor
 </p>
 
 The HTML `<br>` element defines a line break.
+The `<hr>` element is used to separate content (or define a change) in an HTML page
