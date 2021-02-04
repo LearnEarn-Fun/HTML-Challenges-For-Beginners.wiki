@@ -23,8 +23,26 @@ Preview:
 
 ## Ordered HTML List
 
-An ordered list starts with the <ol> tag. Each list item starts with the <li> tag.
+An ordered list starts with the `<ol>` tag. Each list item starts with the `<li>` tag.
 
 The list items will be marked with numbers by default:
 
 Code:
+
+`<ol>`
+
+  `<li>Coffee</li>`
+
+  `<li>Tea</li>`
+
+  `<li>Milk</li>`
+
+`</ol>`
+
+Preview:
+
+<ol>
+  <li>Coffee</li>
+  <li>Tea</li>
+  <li>Milk</li>
+</ol>
